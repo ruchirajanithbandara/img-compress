@@ -1,0 +1,13 @@
+{
+  "background_color": "#0f172a",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "QuickImg Compressor",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "QuickImg",
+  "start_url": "/",
+  "theme_color": "#0f172a",
+  "id": "/img-compress/",
+  "description": "100% offline and private image compressor. Compress JPG, PNG, and WEBP images directly on your device."
+}
